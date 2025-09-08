@@ -3,9 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Todo app</title>
 </head>
 <body>
-    
+   <header class="header">
+    <h1>To-do List</h1>
+    <button id="menu-toggle" class="menu-button">☰</button>
+   </header>
+
+   <div class="app-container">
+        <aside class="sidebar">
+          <div class="sidebar-header">
+            <h2>Progetti</h2>
+            <button id="add-project-btn" class="btn-add">+ Nuovo Progetto</button>
+          </div>
+
+          <div class="project-list" id="project-list">
+
+
+          </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="project-header">
+                <h2 id="current-project-name">Inbox</h2>
+                <button id="add-todo-btn" class="btn-add">+ Nuovo Todo</button>
+            </div>
+
+            <div class="todo-list" id="todo-list">
+
+            </div>
+        </main>
+   </div>
+
+
+   <dialog id="todo-form-dialog" class="modal">
+    <form id="todo-form">
+        <h3 id="todo-form-title">Nuovo Todo</h3>
+
+        <div class="form-group">
+            <label for="todo-title">Titolo:</label>
+            <input type="text" id="todo-title" name="title" required>
+        </div>
+
+        <div class="form-group">
+            <label for="todo-desc">Descrizione:</label>
+            <textarea id="todo-desc" name="desc"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="todo-date">Data:</label>
+            <input type="date" id="todo-date" name="dueDate">
+        </div>
+
+        <div class="form-group">
+            <label for="todo-priority">Priorità:</label>
+            <select id="todo-priority" name="priority">
+                <option value="low">Bassa</option>
+                <option value="medium" selected>Media</option>
+                <option value="high">Alta</option>
+            </select>
+        </div>
+
+        <div class="form-actions">
+            <button type="button" id="todo-cancel">Annulla</button>
+            <button type="submit" id="todo-submit">Aggiungi</button>
+        </div>
+    </form>
+   </dialog>
+
+   <dialog id="project-form-dialog" class="modal">
+    <form id="project-form">
+        <h3>Nuovo Progetto</h3>
+
+        <div class="form-group">
+            <label for="project-name">Nome:</label>
+            <input type="text" id="project-name" name="name" required>
+        </div>
+
+        <div class="form-actions">
+            <button type="button" id="project-cancel">Annulla</button>
+            <button type="submit" id="project-submit">Aggiungi</button>
+        </div>
+    </form>
+   </dialog>
 </body>
 </html>
